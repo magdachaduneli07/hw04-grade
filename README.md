@@ -39,3 +39,16 @@ grade: F
 result: not passed
 you failed
 studentss-MacBook-Pro:grade students$ 
+
+
+
+
+
+
+| Score | Expected Grade | Program Output |
+|---|---|---|
+| 0 | F | F, not passed, you failed |
+| 50 | F | F, not passed, you failed |
+| 51 | E | E, passed, you need to work hard |
+| 91 | A | A, passed, Excellent |
+| 100 | A | A, passed, Excellent |
